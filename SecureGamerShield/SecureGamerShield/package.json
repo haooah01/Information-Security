@@ -12,6 +12,6 @@
   "devDependencies": {
     "cross-env": "^7.0.3",
     "tsx": "^4.19.4",
-    "vite": "^6.3.5"
+    "vite": "^6.4.3"
   }
 }
